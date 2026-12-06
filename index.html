@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Arafa Almanac</title>
+<meta name="description" content="The Arafa Almanac: an ongoing archive of learning, experiences, ideas, and ambitions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400;1,9..144,600&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="topbar" id="topbar">
+  <a class="brand" href="#cover" aria-label="The Arafa Almanac, back to the cover">
+    <span class="brand-mark">A</span><span class="brand-word">The Arafa Almanac</span>
+  </a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">
+    <span class="menu-lines" aria-hidden="true"></span><span class="menu-label">Contents</span>
+  </button>
+  <nav class="nav" id="nav" aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#academics">Academics</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#beyond">Beyond</a>
+    <a href="#projects">Projects</a>
+    <a href="#future">Futures</a>
+    <a href="#road-ahead">Road ahead</a>
+    <a href="#phases">Phases</a>
+    <a href="#archive">Yearbook</a>
+    <a href="#reflection">Reflection</a>
+    <a href="#gallery">Gallery</a>
+  </nav>
+</header>
+
+<main>
+<!-- ============ COVER ============ -->
+<section class="cover" id="cover">
+  <div class="cover-meta">
+    <span>Vol. I</span><span class="dot"></span><span>Edition 2026–2027</span><span class="dot"></span><span>Depok, Indonesia</span><span class="dot"></span><span>Price: one scroll</span>
+  </div>
+  <div class="cover-grid">
+    <div class="cover-text">
+      <h1 class="masthead"><span class="mh-the">The</span><span class="mh-arafa">Arafa</span><span class="mh-alm">Almanac</span></h1>
+      <p class="hello" data-bind="profile.hello"></p>
+      <p class="tagline" data-bind="profile.tagline"></p>
+      <p class="lede" data-bind="profile.intro"></p>
+      <p class="lede small" data-bind="profile.whatsInside"></p>
+      <div class="cover-ctas">
+        <a class="btn" href="#academics">Read the grades first</a>
+        <a class="btn ghost" href="#future">Skip to the future ↘</a>
+      </div>
+    </div>
+    <div class="cover-art">
+      <div class="sun" aria-hidden="true"></div>
+      <figure class="ph ph-hero" data-slot="heroMain"></figure>
+      <figure class="ph ph-hero2" data-slot="heroSecondary"></figure>
+      <div class="stamp stamp-round" aria-hidden="true"><span>Certified<br><b>100%</b><br>Human</span></div>
+      <p class="note note-hero" aria-hidden="true">← that's me. thumbs-up improvised</p>
+      <div class="tiger-float" aria-hidden="true" data-tiger="wave"></div>
+    </div>
+  </div>
+  <div class="contents-strip" aria-label="In this issue">
+    <span class="cs-title">In this issue</span>
+    <a href="#about"><b>A</b> About me</a>
+    <a href="#academics"><b>B</b> Academic archive</a>
+    <a href="#achievements"><b>C</b> Achievements</a>
+    <a href="#beyond"><b>D</b> Beyond the classroom</a>
+    <a href="#projects"><b>E</b> Projects &amp; research</a>
+    <a href="#future"><b>F</b> Where could I end up?</a>
+  </div>
+  <a class="scroll-cue" href="#about"><span>Scroll &amp; explore</span><span class="arrow" aria-hidden="true">↓</span></a>
+</section>
+
+<!-- ============ A. ABOUT ============ -->
+<section class="band about" id="about">
+  <header class="sec-head">
+    <span class="sec-letter">A</span>
+    <div><p class="kicker">Section A</p><h2>About me</h2><p class="sec-sub">The person behind the paperwork.</p></div>
+  </header>
+  <div class="about-grid">
+    <div class="about-copy">
+      <p class="big-para">I'm Arafa Nuhbahtra, a <b>Grade 12</b> student at <b>Pribadi Premiere School</b> in Depok, Indonesia.</p>
+      <p data-bind="profile.approach"></p>
+      <p class="pending-text" data-bind-pending="profile.personality"></p>
+      <h3 class="mini-h">Things I keep coming back to</h3>
+      <ul class="chips" id="interestChips"></ul>
+    </div>
+    <div class="about-photos">
+      <figure class="ph ph-about1" data-slot="aboutMain"></figure>
+      <figure class="ph ph-about2" data-slot="aboutSecond"></figure>
+      <p class="note note-about" aria-hidden="true">spot the tiger(s) ↓</p>
+    </div>
+    <aside class="field-notes">
+      <h3>Field notes</h3>
+      <p class="fn-sub">Documented facts. Mildly embarrassing ones included.</p>
+      <dl id="funFacts"></dl>
+      <figure class="ph ph-silly" data-slot="aboutSilly"></figure>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ B. ACADEMICS ============ -->
+<section class="band academics" id="academics">
+  <header class="sec-head">
+    <span class="sec-letter">B</span>
+    <div><p class="kicker">Section B</p><h2>The academic archive</h2><p class="sec-sub">Official CKM transcript results, Grades 10 and 11. Grade 12 is still being written.</p></div>
+  </header>
+
+  <div class="acad-top">
+    <div class="avg-card">
+      <p class="avg-label">Four-semester average</p>
+      <p class="avg-num" id="avgNum">—</p>
+      <p class="avg-foot">Grade 10 S1 to Grade 11 S2 · <span data-bind="academics.source"></span></p>
+      <p class="avg-foot" style="margin-top:6px;opacity:.85" data-bind="academics.curriculum"></p>
+    </div>
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3>Semester by semester</h3>
+        <div class="seg" role="group" aria-label="Chart style">
+          <button class="on" data-chart="line" aria-pressed="true">Line</button>
+          <button data-chart="bar" aria-pressed="false">Bars</button>
+        </div>
+      </div>
+      <div class="fig" id="semFig"><svg id="semChart" role="img" aria-label="Semester scores chart"></svg></div>
+      <p class="chart-note">Scale starts at 93.0 so the small differences are visible. Hover or tap a point for details.</p>
+      <p class="chart-readout" id="semReadout" aria-live="polite">Tap a semester.</p>
+    </div>
+  </div>
+
+  <div class="tests">
+    <div class="test-card" id="testIelts"></div>
+    <div class="test-card sat" id="testSat"></div>
+  </div>
+
+  <div class="acad-bottom">
+    <div class="overview-card">
+      <h3>Grade 12 Semester 1 at a glance</h3>
+      <p class="tiny">From my Student-Led Conference.</p>
+      <div class="ov-stats" id="ovStats"></div>
+      <h4 class="mini-h">Subjects I'm proudest of</h4>
+      <ul class="chips" id="proudChips"></ul>
+    </div>
+    <div class="subjects-card">
+      <h3>Subject comparison</h3>
+      <div id="subjectBars"></div>
+    </div>
+    <div class="highlights-card">
+      <h3>Highlights</h3>
+      <ol id="acadHighlights"></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ============ C. ACHIEVEMENTS ============ -->
+<section class="band achievements" id="achievements">
+  <header class="sec-head">
+    <span class="sec-letter">C</span>
+    <div><p class="kicker">Section C</p><h2>The achievement archive</h2><p class="sec-sub">Medals, stages, programmes. Tap a card for details.</p></div>
+  </header>
+  <div class="filters" id="achFilters" role="group" aria-label="Filter achievements"></div>
+  <div class="ach-wall" id="achWall"></div>
+</section>
+
+<!-- ============ D. BEYOND ============ -->
+<section class="band beyond" id="beyond">
+  <header class="sec-head">
+    <span class="sec-letter">D</span>
+    <div><p class="kicker">Section D</p><h2>Beyond the classroom</h2><p class="sec-sub">Councils, cleanups, captaincies and a surprising amount of tutoring.</p></div>
+  </header>
+  <div class="beyond-grid">
+    <div class="roles" id="roles"></div>
+    <div class="beyond-side">
+      <div class="yot">
+        <h3>Young On Top Depok · Green Division initiatives</h3>
+        <div id="yotList"></div>
+      </div>
+      <div class="beyond-collage">
+        <figure class="ph" data-slot="beyond1"></figure>
+        <figure class="ph" data-slot="beyond2"></figure>
+        <figure class="ph" data-slot="beyond3"></figure>
+      </div>
+      <div class="cod" id="codFact"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ E. PROJECTS ============ -->
+<section class="band projects" id="projects">
+  <header class="sec-head">
+    <span class="sec-letter">E</span>
+    <div><p class="kicker">Section E</p><h2>Projects &amp; research</h2><p class="sec-sub">Things I've built, studied, or can't stop thinking about.</p></div>
+  </header>
+  <div class="proj-list" id="projList"></div>
+</section>
+
+<!-- ============ F. FUTURE ============ -->
+<section class="band future" id="future">
+  <figure class="ph ph-banner" data-slot="futureBanner"></figure>
+  <header class="sec-head light">
+    <span class="sec-letter">F</span>
+    <div><p class="kicker">Section F</p><h2>Where could I end up?</h2><p class="sec-sub">The future is still unwritten.</p></div>
+  </header>
+  <p class="disclaimer">Nothing on this map is an acceptance or an award. Some of these are live applications, some are plans, some are just ideas. Statuses come from a summary made on 1 December 2026 and may have changed since, so treat them as plans to confirm.</p>
+  <div class="map-wrap">
+    <div class="map-card">
+      <div class="fig map-fig" id="mapFig"><svg id="worldMap" role="img" aria-label="Map of possible destinations from Depok"></svg></div>
+      <div class="region-tabs" id="regionTabs" role="tablist" aria-label="Choose a region"></div>
+    </div>
+    <div class="path-panel" id="pathPanel" aria-live="polite"></div>
+  </div>
+  <div class="legend" id="statusLegend"></div>
+</section>
+
+<!-- ============ ROAD AHEAD (HORIZN) ============ -->
+<section class="band road" id="road-ahead">
+  <header class="sec-head">
+    <span class="sec-letter">G</span>
+    <div><p class="kicker">Section G</p><h2>The road ahead</h2><p class="sec-sub">An ambitious plan. A few backup plans. And quite a lot of applications.</p></div>
+  </header>
+  <div class="road-bar">
+    <div class="filters" id="roadFilters" role="group" aria-label="Filter timeline by category"></div>
+    <div class="road-actions">
+      <button class="linkbtn" id="expandAll">Open all months</button>
+      <button class="linkbtn" id="collapseAll">Close all</button>
+    </div>
+  </div>
+  <div class="legend" id="roadLegend"></div>
+  <div class="road-list" id="roadList"></div>
+  <p class="road-foot">Curated from my HORIZN timeline (snapshot <span id="snapDate"></span>). Dates come from HORIZN and may change. <a class="ext" id="hornLink" href="https://horizntrack.netlify.app/" target="_blank" rel="noopener">Explore my full timeline on HORIZN ↗</a></p>
+</section>
+
+<!-- ============ PHASES ============ -->
+<section class="band phases" id="phases">
+  <header class="sec-head">
+    <span class="sec-letter">H</span>
+    <div><p class="kicker">Section H</p><h2>My journey through time</h2><p class="sec-sub">Flip through the chapters. Only the first one has actually happened.</p></div>
+  </header>
+  <div class="phase-tabs" id="phaseTabs" role="tablist" aria-label="Choose a phase"></div>
+  <div class="phase-page" id="phasePage" role="tabpanel" aria-live="polite"></div>
+  <p class="tiny center">Grades and achievements stay in their sections above, whichever chapter you're on.</p>
+</section>
+
+<!-- ============ YEARBOOK ============ -->
+<section class="band archive" id="archive">
+  <header class="sec-head">
+    <span class="sec-letter">I</span>
+    <div><p class="kicker">Section I</p><h2>The yearbook</h2><p class="sec-sub">One edition per year. Collect them all.</p></div>
+  </header>
+  <div class="edition-tabs" id="editionTabs" role="tablist" aria-label="Choose an edition"></div>
+  <div class="edition" id="editionPage" role="tabpanel"></div>
+</section>
+
+<!-- ============ REFLECTION ============ -->
+<section class="band reflection" id="reflection">
+  <header class="sec-head">
+    <span class="sec-letter">J</span>
+    <div><p class="kicker">Section J</p><h2>Reflection, honestly</h2><p class="sec-sub">From my Grade 12 Semester 1 Student-Led Conference.</p></div>
+  </header>
+  <blockquote class="pullquote" id="proudQuote"></blockquote>
+  <div class="refl-grid">
+    <div class="refl-col good"><h3>The good stuff</h3><ul id="strengths"></ul></div>
+    <div class="refl-col bad"><h3>Plot development needed</h3><ul id="challenges"></ul><p class="note">working on it. slowly. actually.</p></div>
+    <div class="refl-col goals"><h3>Semester 2 goals</h3><div id="reflGoals"></div></div>
+  </div>
+  <div class="commit">
+    <h3>What I committed to</h3>
+    <ul id="commitments"></ul>
+    <p class="closing" id="closingLine"></p>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="band gallery" id="gallery">
+  <header class="sec-head">
+    <span class="sec-letter">K</span>
+    <div><p class="kicker">Section K</p><h2>The photo drawer</h2><p class="sec-sub">Real photos only. Empty frames are waiting for their moment.</p></div>
+  </header>
+  <div class="filters" id="galFilters" role="group" aria-label="Filter gallery"></div>
+  <div class="gal-grid" id="galGrid"></div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p class="foot-title">The Arafa Almanac</p>
+    <p data-bind="profile.tagline"></p>
+    <p class="tiny">Vol. I · 2026–2027 · Built with HTML, CSS and stubbornness. No tigers were harmed.</p>
+    <a class="ext" href="https://horizntrack.netlify.app/" target="_blank" rel="noopener">Explore my full timeline on HORIZN ↗</a>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+  <figure class="lb-fig"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next photo">›</button>
+</div>
+
+<!-- Content first, then design logic -->
+<script src="data.js"></script>
+<script src="photos.js"></script>
+<script src="horizn-timeline.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
