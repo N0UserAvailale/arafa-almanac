@@ -89,6 +89,18 @@ window.PHOTOS = {
     usedIn: "About Me, gallery"
   },
 
+  prestasiGroup: {
+    src: "assets/PRESTASIfestGroupPhoto.jpeg",
+    alt: "Students posing together with the school's tiger mascots at PRESTASI Fest",
+    caption: "PRESTASI Fest. The tiger department was fully staffed.",
+    position: "center center",
+    aspect: "3/2", frame: "polaroid", rotate: -2, size: "m",
+    category: "School Life",
+    description: "A group photograph with students and the school's tiger mascots at PRESTASI Fest.",
+    enabled: true,
+    usedIn: "Gallery and school life archive"
+  },
+
   /* ---------- PLACEHOLDERS (add a file and fill in src) ---------- */
   certIspo: {
     src: "", alt: "ISPO medal or certificate", caption: "ISPO gold, photo coming soon",
@@ -162,6 +174,14 @@ window.PHOTO_SLOTS = {
    Placeholders (src: "") show as "coming soon" cards.
 */
 window.GALLERY = [
-  "tedxHero", "tigerMascot", "withDad", "jakartaSkyline", "sillyFace",
-  "osis", "cleanup", "basketball", "projectMathSync"
+   "tedxHero",
+  "tigerMascot",
+  "prestasiGroup",
+  "withDad",
+  "jakartaSkyline",
+  "sillyFace",
+  "osis",
+  "cleanup",
+  "basketball",
+  "projectMathSync"
 ];
